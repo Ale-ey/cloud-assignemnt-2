@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: db-config
+  namespace: edutrack
+data:
+  DB_PORT: "5432"
+  # DB_NAME will be set per service (student_db, course_db, enrollment_db)
+  # DB_HOST, DB_USER, and DB_PASSWORD will be in secrets
